@@ -94,3 +94,5 @@
 // let minValue = Number.MIN_VALUE; 
 
 // console.log(minValue);
+
+console.log("new code");
